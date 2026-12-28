@@ -15,7 +15,7 @@
     "merge": "~1.0.0",
     "minimist": "0.0.5",
     "mkdirp": "~0.3.3",
-    "plist": "0.2.1",
+    "plist": "3.0.5",
     "xtend": "^4.0.0"
   },
   "bundledDependencies": [
